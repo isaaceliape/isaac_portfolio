@@ -1,0 +1,146 @@
+.page {
+  min-height: 100vh;
+  padding: 56px 24px;
+  background: radial-gradient(circle at top left, #f2f2f2, #ffffff 50%);
+  font-family: var(--font-geist-sans);
+}
+
+.main {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 680px;
+}
+
+.hero h1 {
+  font-size: clamp(2.75rem, 4vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #353535;
+}
+
+.subtle {
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #767676;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ctas a {
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary {
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.35);
+}
+
+.secondary {
+  border: 1px solid rgba(15, 23, 42, 0.25);
+  color: #0f172a;
+}
+
+.primary:hover,
+.secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(15, 23, 42, 0.35);
+}
+
+.blogSection {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.blogSection h2 {
+  font-size: 2.25rem;
+}
+
+.postGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.postCard {
+  padding: 20px;
+  border-radius: 24px;
+  background: white;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.postCard h3 {
+  font-size: 1.4rem;
+}
+
+.postCard p {
+  color: #4d4d4d;
+  line-height: 1.5;
+}
+
+.postDate {
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8b8b8b;
+}
+
+.postLink {
+  margin-top: auto;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #3b82f6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    background: radial-gradient(circle at top left, #1b1b1b, #0a0a0a 60%);
+  }
+
+  .hero p,
+  .postCard p {
+    color: #cfcfcf;
+  }
+
+  .postCard {
+    background: #141414;
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 30px 50px rgba(0, 0, 0, 0.6);
+  }
+
+  .postCard h3 {
+    color: #f3f3f3;
+  }
+
+  .postLink {
+    color: #60a5fa;
+  }
+}

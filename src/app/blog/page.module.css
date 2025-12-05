@@ -1,0 +1,117 @@
+.page {
+  min-height: 100vh;
+  padding: 64px 24px 120px;
+  background: linear-gradient(135deg, #f9fafb, #ffffff 45%, #f3f4f6 100%);
+  font-family: var(--font-geist-sans);
+}
+
+.main {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 3vw, 3.25rem);
+  line-height: 1.2;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #3f3f3f;
+  line-height: 1.6;
+}
+
+.subtle {
+  font-size: 0.83rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  color: #0e1b2a;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(14, 27, 42, 0.25);
+}
+
+.listing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.postCard {
+  background: white;
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 30px 50px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+}
+
+.category {
+  color: #0a84ff;
+}
+
+.postCard h2 {
+  font-size: 1.45rem;
+}
+
+.postCard p {
+  color: #4a4a4a;
+  line-height: 1.5;
+}
+
+.readLink {
+  margin-top: auto;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    background: linear-gradient(135deg, #05070c, #090c14 45%, #0c121f 100%);
+  }
+
+  .postCard {
+    background: #111827;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .postCard p {
+    color: #d1d5db;
+  }
+
+  .metaRow,
+  .category,
+  .date,
+  .readLink {
+    color: #9ca3af;
+  }
+}
